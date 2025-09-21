@@ -6,7 +6,9 @@ import router from './router/router'
 function App() {
   return (
     <>
-      <RouterProvider router={router}/>
+      <RouterProvider router={router}
+      fallbackElement={<div>Loading...</div>}
+      />
     </>
   )
 }
